@@ -47,6 +47,7 @@ Fixed order, shortest queue, shortest expected wait and full rollout serve as re
 ```
 pilot/         early tests, kept separate from the main results
 src/           simulator and routing methods
+test/          automated tests
 experiments/   settings and random seeds for the main runs
 results/       results from the main runs only
 docs/          decision log and technical notes
